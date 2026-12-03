@@ -144,4 +144,13 @@ The datasets used can be found here: https://github.com/jamtheim/LUND-PROBE and 
 This project is released under the **MIT License**.
 
 ## How to cite
-> Chibike Ubgam, Hazrat Ali, Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation, September 2026. Preprint link to be added here
+> Ugbam, C., Bilal, M., Ashraf, S., Wu, J., Murad, S., Qureshi, R. and Ali, H., 2026. Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation. arXiv preprint arXiv:2611.34230.
+### Bibtex entry
+```latex
+@article{ugbam2026weakly,
+  title={Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation},
+  author={Ugbam, Chibike and Bilal, Muhammad and Wu, Jia and Murad, Shafaq and Qureshi, Rizwan and Ali, Hazrat},
+  journal={arXiv preprint arXiv:2611.34230},
+  year={2026}
+}
+```
