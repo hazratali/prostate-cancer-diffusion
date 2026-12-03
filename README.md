@@ -149,7 +149,7 @@ This project is released under the **MIT License**.
 ```latex
 @article{ugbam2026weakly,
   title={Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation},
-  author={Ugbam, Chibike and Bilal, Muhammad and Wu, Jia and Murad, Shafaq and Qureshi, Rizwan and Ali, Hazrat},
+  author={Ugbam, Chibike and Bilal, Muhammad and Ashraf, Shazad and Wu, Jia and Murad, Shafaq and Qureshi, Rizwan and Ali, Hazrat},
   journal={arXiv preprint arXiv:2611.34230},
   year={2026}
 }
